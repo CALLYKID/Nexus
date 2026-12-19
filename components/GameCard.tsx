@@ -1,0 +1,3 @@
+import Link from "next/link";
+import type {Game} from "../types/game";
+export default function GameCard({game}:{game:Game}){return <Link className="gamecard" href={"/play/?id="+encodeURIComponent(game.id)}><div className="cover" style={game.thumbnail?{backgroundImage:`linear-gradient(180deg,#07091400 48%,#070914b8),url(${game.thumbnail})`}:undefined}>{!game.thumbnail&&<><div className="orbit"/><span className="covermark">N</span></>}<span className="coverlabel">NEXUS / {game.engine.toUpperCase()}</span></div><div className="cardbody"><span className="eyebrow">{game.engine} · {game.genre}</span><h3>{game.title}</h3><p>{game.description}</p><span className="action">Play game →</span></div></Link>}

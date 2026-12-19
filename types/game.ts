@@ -1,0 +1,1 @@
+export type Game={id:string;title:string;description:string;engine:"Godot"|"Scratch";genre:string;releaseDate:string|null;developmentWeek:number|null;thumbnail:string|null;generatedThumbnail:boolean;gamePath:string;projectFile?:string;controls:string;featured:boolean;tags:string[];version:string;series?:string;part?:number};

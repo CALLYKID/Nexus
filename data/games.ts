@@ -1,0 +1,22 @@
+
+import type {Game} from "../types/game";
+
+export const games:Game[]=[
+{id:"platformer",title:"Platformer Game",description:"A Godot platformer from the NEXUS collection.",engine:"Godot",genre:"Platformer",releaseDate:null,developmentWeek:null,thumbnail:null,generatedThumbnail:true,gamePath:"/games/godot/platformer/index.html",controls:"Use the controls shown in the game.",featured:true,tags:["platformer"],version:"1.0"},
+
+{id:"modern-platformer",title:"Modern Platformer",description:"A modern platforming game built in Godot.",engine:"Godot",genre:"Platformer",releaseDate:null,developmentWeek:null,thumbnail:null,generatedThumbnail:true,gamePath:"/games/godot/modern-platformer/index.html",controls:"Use the controls shown in the game.",featured:false,tags:["platformer"],version:"1.0"},
+
+{id:"modern-platformer-2",title:"Modern Platformer 2",description:"A second modern Godot platformer.",engine:"Godot",genre:"Platformer",releaseDate:null,developmentWeek:null,thumbnail:null,generatedThumbnail:true,gamePath:"/games/godot/modern-platformer-2/index.html",controls:"Use the controls shown in the game.",featured:false,tags:["platformer"],version:"1.0"},
+
+{id:"raycasting-1",title:"3D Raycasting Platform",description:"The first chapter of the 3D raycasting platform adventure.",engine:"Scratch",genre:"3D Platformer",releaseDate:null,developmentWeek:null,thumbnail:"/images/covers/raycasting-1.jpg",generatedThumbnail:true,gamePath:"/games/scratch-html/3d-raycasting-platform-part-1.html",projectFile:"/games/scratch/3d-raycasting-platform-part-1.sb3",controls:"Use the controls presented by the Scratch project.",featured:true,tags:["3d","raycasting","platformer"],version:"1.0",series:"3D Raycasting Platform",part:1},
+
+{id:"raycasting-2",title:"3D Raycasting Platform — Part 2",description:"Continue the raycasting platform adventure in its second chapter.",engine:"Scratch",genre:"3D Platformer",releaseDate:null,developmentWeek:null,thumbnail:"/images/covers/raycasting-2.jpg",generatedThumbnail:true,gamePath:"/games/scratch-html/3d-raycasting-platform-part-2.html",projectFile:"/games/scratch/3d-raycasting-platform-part-2.sb3",controls:"Use the controls presented by the Scratch project.",featured:false,tags:["3d","raycasting","platformer"],version:"1.0",series:"3D Raycasting Platform",part:2},
+
+{id:"advanced-1",title:"Advanced Platformer",description:"The opening chapter of the advanced platforming series.",engine:"Scratch",genre:"Precision Platformer",releaseDate:null,developmentWeek:null,thumbnail:"/images/covers/advanced-1.jpg",generatedThumbnail:true,gamePath:"/games/scratch-html/advanced-platformer-part-1.html",projectFile:"/games/scratch/advanced-platformer-part-1.sb3",controls:"Use the controls presented by the Scratch project.",featured:false,tags:["platformer","advanced"],version:"1.0",series:"Advanced Platformer",part:1},
+
+{id:"advanced-2",title:"Advanced Platformer — Part 2",description:"A new set of stages in the advanced platformer series.",engine:"Scratch",genre:"Precision Platformer",releaseDate:null,developmentWeek:null,thumbnail:"/images/covers/advanced-2.jpg",generatedThumbnail:true,gamePath:"/games/scratch-html/advanced-platformer-part-2.html",projectFile:"/games/scratch/advanced-platformer-part-2.sb3",controls:"Use the controls presented by the Scratch project.",featured:false,tags:["platformer","advanced"],version:"1.0",series:"Advanced Platformer",part:2},
+
+{id:"advanced-3",title:"Advanced Platformer — Part 3",description:"More challenging stages and hazards in the third chapter.",engine:"Scratch",genre:"Precision Platformer",releaseDate:null,developmentWeek:null,thumbnail:"/images/covers/advanced-3.jpg",generatedThumbnail:true,gamePath:"/games/scratch-html/advanced-platformer-part-3.html",projectFile:"/games/scratch/advanced-platformer-part-3.sb3",controls:"Use the controls presented by the Scratch project.",featured:false,tags:["platformer","advanced"],version:"1.0",series:"Advanced Platformer",part:3},
+
+{id:"advanced-4",title:"Advanced Platformer — Part 4",description:"The fourth chapter of the advanced platforming adventure.",engine:"Scratch",genre:"Precision Platformer",releaseDate:null,developmentWeek:null,thumbnail:"/images/covers/advanced-4.jpg",generatedThumbnail:true,gamePath:"/games/scratch-html/advanced-platformer-part-4.html",projectFile:"/games/scratch/advanced-platformer-part-4.sb3",controls:"Use the controls presented by the Scratch project.",featured:false,tags:["platformer","advanced"],version:"1.0",series:"Advanced Platformer",part:4}
+];
