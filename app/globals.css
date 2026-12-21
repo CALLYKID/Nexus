@@ -1,1 +1,187 @@
 *{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth}body{margin:0;background:#080a12;color:#f2f3ff;font-family:system-ui,-apple-system,sans-serif;min-height:100vh;background-image:radial-gradient(ellipse at 15% 5%,#27204b 0,transparent 38%),radial-gradient(ellipse at 95% 35%,#102b40 0,transparent 35%);background-attachment:fixed}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button,a,input,select{outline-offset:4px}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #7ce8ff}.nav{position:sticky;top:12px;z-index:10;max-width:1200px;margin:12px auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;background:#141724e8;border:1px solid #a2a9e12b;border-radius:18px;box-shadow:0 12px 40px #0005;backdrop-filter:blur(16px)}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em}.brand small{display:block;font-size:9px;letter-spacing:.22em;color:#b7bbd8}.mark{display:grid;place-items:center;width:40px;height:40px;border:1px solid #9b87ff;border-radius:12px;color:#c7bbff;background:linear-gradient(135deg,#433078,#12394b);font-size:25px}.links{display:flex;gap:8px}.links a{padding:10px 14px;border-radius:10px;color:#bfc2d8}.links a:hover,.links .active{background:#ffffff12;color:white}.menu{display:none;background:#242638;color:white;border:1px solid #41445e;border-radius:8px;padding:8px}main{max-width:1200px;margin:auto;min-height:75vh}.hero{padding:clamp(64px,12vw,150px) 28px 70px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 49%,#9d8dff12 50%,transparent 51%),linear-gradient(transparent 49%,#9d8dff12 50%,transparent 51%);background-size:44px 44px;mask-image:linear-gradient(90deg,transparent,#000)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(38px,7vw,86px);line-height:1.02;letter-spacing:-.055em;margin:16px 0 20px}h1 span{display:block;color:#b3a4ff}h2{font-size:clamp(25px,4vw,42px);letter-spacing:-.04em;margin:12px 0 22px}h3{font-size:23px;margin:8px 0}p{color:#b5b9d1;line-height:1.6}.eyebrow{color:#80dcef;font-size:12px;letter-spacing:.17em;font-weight:700;text-transform:uppercase}.hero p{font-size:clamp(17px,2.5vw,23px)}.actions,.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:20px 0}.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:12px 20px;font-weight:700;border:1px solid #ffffff26}.primary{background:linear-gradient(120deg,#9c8aff,#7edcf0);color:#101221}.secondary{background:#222638;color:#f3f3ff}.primary:hover,.secondary:hover{filter:brightness(1.15)}.section{padding:36px 28px 64px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px}.gamecard,.stat{background:linear-gradient(145deg,#22243be8,#111520ef);border:1px solid #a1a6d82e;border-radius:20px;overflow:hidden;box-shadow:0 16px 36px #0003}.gamecard{transition:transform .2s,border-color .2s}.gamecard:hover{transform:translateY(-4px);border-color:#998aff}.cover{height:180px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse at 65% 20%,#6151ac,#202447 50%,#0b1729)}.orbit{position:absolute;width:180px;height:180px;border:1px solid #b8adff80;border-radius:50%;box-shadow:0 0 35px #796aff50;transform:rotate(-25deg) scaleY(.65)}.covermark{font-size:70px;font-weight:900;color:#e1dcff;text-shadow:0 0 28px #9785ff}.coverlabel{position:absolute;bottom:12px;left:16px;font-size:10px;letter-spacing:.15em;color:#ddd8ff}.cardbody{padding:20px}.action{color:#a9dff9;font-weight:700}.filters label{display:grid;gap:6px;color:#c8cbe0}.filters input,.filters select{background:#171b2a;color:white;border:1px solid #444960;border-radius:10px;padding:10px 14px}.viewport{width:100%;aspect-ratio:16/9;background:#05060b;border:1px solid #444960;border-radius:16px;display:grid;place-items:center;overflow:hidden}.viewport iframe{width:100%;height:100%;border:0}.viewport:fullscreen{border-radius:0;aspect-ratio:auto}.playerlabel{margin-top:24px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin:24px 0}.stat{padding:20px;display:grid;gap:8px}.stat strong{font-size:32px;color:#b4a7ff}.stat span{color:#c3c6db}footer{max-width:1200px;margin:auto;padding:24px 28px;border-top:1px solid #ffffff20;color:#a6aac1;font-size:13px}@media(max-width:1240px){.nav{margin:12px 16px}}@media(max-width:600px){.nav{flex-wrap:wrap;padding:10px 14px}.menu{display:block}.links{display:none;width:100%;flex-direction:column}.links.open{display:flex}.hero,.section{padding-left:18px;padding-right:18px}.viewport{aspect-ratio:4/3}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}.cover{background-size:cover;background-position:center}.cover:has([data-cover]){background-size:cover}.player-cover{position:relative;max-width:760px;margin:24px 0 18px;border:1px solid #ffffff24;border-radius:16px;overflow:hidden;box-shadow:0 20px 50px #0006}.player-cover img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.player-cover span{position:absolute;right:14px;bottom:14px;padding:7px 10px;border-radius:7px;background:#080a12d9;color:#d8e9ff;font-size:10px;font-weight:800;letter-spacing:.15em}.note{font-size:13px;color:#8f9ab8}.gamecard .cover{isolation:isolate}.gamecard .cover:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#080a12a8);pointer-events:none}.coverlabel{z-index:1;text-shadow:0 2px 8px #000}
+
+
+/* ==============================
+   NEXUS DEVELOPER PROFILE
+============================== */
+
+.developer-page {
+  padding-top: 65px;
+}
+
+.developer-intro {
+  max-width: 850px;
+  padding: 25px 0 15px;
+}
+
+.developer-intro h1 {
+  margin-bottom: 12px;
+}
+
+.developer-role {
+  color: #80dcef;
+  font-size: 17px;
+  font-weight: 750;
+  letter-spacing: .04em;
+  margin-bottom: 25px;
+}
+
+.developer-lead {
+  font-size: clamp(18px, 2.5vw, 23px);
+  color: #e0e2f5;
+  max-width: 750px;
+}
+
+.developer-content {
+  display: grid;
+  gap: 18px;
+  margin-top: 45px;
+}
+
+.developer-block {
+  padding: 30px;
+  margin-bottom: 20px;
+  background: linear-gradient(145deg, #20243be8, #111520ef);
+  border: 1px solid #a1a6d82e;
+  border-radius: 20px;
+  box-shadow: 0 16px 36px #0003;
+}
+
+.developer-block h2 {
+  font-size: clamp(25px, 4vw, 34px);
+  margin: 12px 0 18px;
+}
+
+.developer-block p {
+  max-width: 780px;
+}
+
+.journey-card,
+.achievement-card,
+.vision-card {
+  padding: 24px;
+  margin: 22px 0;
+  background: #ffffff08;
+  border: 1px solid #a1a6d82e;
+  border-radius: 16px;
+}
+
+.journey-number {
+  color: #b3a4ff;
+  font-size: 35px;
+  font-weight: 850;
+  letter-spacing: -.05em;
+  margin-bottom: 12px;
+}
+
+.journey-progress {
+  height: 8px;
+  background: #ffffff15;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 20px 0 10px;
+}
+
+.journey-progress div {
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(90deg, #9c8aff, #7edcf0);
+  border-radius: inherit;
+}
+
+.achievement-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.achievement-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  color: #c7bbff;
+  background: #7863d52b;
+  border: 1px solid #9b87ff55;
+  border-radius: 13px;
+  font-size: 24px;
+}
+
+.vision-card {
+  border-color: #8c80e955;
+  background: linear-gradient(135deg, #302653aa, #102a3aaa);
+}
+
+.vision-card h3 {
+  color: #d6ceff;
+  line-height: 1.4;
+}
+
+.developer-welcome {
+  color: #b3a4ff;
+  font-size: 20px;
+  font-weight: 750;
+  margin-top: 25px;
+}
+
+.developer-projects {
+  margin-top: 45px;
+}
+
+.developer-projects > h3 {
+  margin-top: 30px;
+}
+
+.developer-project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 12px;
+  margin: 15px 0 25px;
+}
+
+.developer-project {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px;
+  background: #ffffff08;
+  border: 1px solid #a1a6d82e;
+  border-radius: 13px;
+  transition: border-color .2s, transform .2s;
+}
+
+.developer-project:hover {
+  border-color: #998aff;
+  transform: translateY(-3px);
+}
+
+.project-engine {
+  color: #80dcef;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+
+.developer-project strong {
+  color: #f2f3ff;
+}
+
+@media(max-width:600px) {
+  .developer-page {
+    padding-top: 35px;
+  }
+
+  .developer-block {
+    padding: 21px;
+  }
+
+  .achievement-card {
+    padding: 17px;
+  }
+
+  .journey-card,
+  .vision-card {
+    padding: 19px;
+  }
+}
